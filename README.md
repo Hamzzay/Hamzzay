@@ -1,32 +1,83 @@
-## 💫 About Me:
-I specialize in delivering robust, scalable, and user-friendly web and mobile applications. Recognized as a Top Rated Plus freelancer on Upwork, I’ve successfully completed 100+ projects, including 15+ SaaS solutions, 30+ hybrid mobile apps, and 10+ AI-powered applications.<br><br>If you're seeking a someone who brings ideas, ensures everything is done the right way, and gets things done fast, let's connect and turn your ideas into reality.
+<div align="center">
 
+# Hi, I'm Hamza 👋
 
-- **Portfolio** : [Hamza Yaseen](https://hamzayaseen.com/)
-- **Linkedin** : [Hamza on Linkedin](https://www.linkedin.com/in/hamzzay/)
-- **Schedule Consultation** : [One-on-One Consultation with Hamza](https://calendly.com/hamzzay/experiment1et)
+### AI Solutions Architect · Full-Stack Developer
 
-<br></br>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&center=true&vCenter=true&width=650&lines=Designing+AI+solutions+that+ship+to+production;AI+Agents+%7C+RAG+%7C+Chatbots+%7C+Voice+AI;Architecture+%E2%86%92+Build+%E2%86%92+Scale;Top+Rated+Plus+on+Upwork+%E2%AD%90" alt="Typing SVG" /></a>
 
-## 💻 𝐌𝐲 𝐄𝐱𝐩𝐞𝐫𝐭𝐢𝐬𝐞 𝐈𝐧𝐜𝐥𝐮𝐝𝐞𝐬:
+</div>
 
-𝐅𝐫𝐨𝐧𝐭-𝐄𝐧𝐝 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭: Proficient in React.js, React Native, Next.js, Vue.js, and React Native, crafting dynamic and responsive user interfaces.
+---
 
-𝐁𝐚𝐜𝐤-𝐄𝐧𝐝 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭: Experienced with Node.js, Nest.js, and Laravel, developing efficient and scalable server-side solutions.
+## 🧠 About Me
 
-𝐒𝐭𝐚𝐭𝐞 𝐌𝐚𝐧𝐚𝐠𝐞𝐦𝐞𝐧𝐭: Skilled in using Redux for predictable state management in complex applications.
+I design and deliver **AI-powered products end-to-end**, from solution architecture and model selection to production-ready web and mobile apps. I'm a **Top Rated Plus** freelancer on Upwork and have completed **200+ projects**, including **50+ AI-powered applications**, **40+ SaaS platforms** and **60+ hybrid mobile apps**.
 
-𝐂𝐥𝐨𝐮𝐝 𝐏𝐥𝐚𝐭𝐟𝐨𝐫𝐦𝐬: Extensive experience with Amazon Web Services (AWS) and Google Cloud Platform (GCP), including S3 and other essential services, enabling the development of scalable and cost-effective solutions.
+If you're looking for someone who brings ideas, makes sure everything is done the right way and gets things done fast, let's connect and turn your ideas into reality.
 
-𝐀𝐈 𝐈𝐧𝐭𝐞𝐠𝐫𝐚𝐭𝐢𝐨𝐧: Proficient in developing AI-powered applications using advanced models such as OpenAI's GPT, Llama, Claude, Grok, DeepSeek, and Google Dialogflow. Experienced in building chatbots and AI agents that enhance user engagement and automate processes.
+## 🏛️ What I Architect & Build
 
-𝐓𝐡𝐢𝐫𝐝-𝐏𝐚𝐫𝐭𝐲 𝐈𝐧𝐭𝐞𝐠𝐫𝐚𝐭𝐢𝐨𝐧𝐬: Extensive experience integrating with services such as Stripe, Twilio, Mailchimp, Google Mail Server, and OneSignal, enhancing application functionality and user engagement.
+| Area | Focus |
+| --- | --- |
+| **AI Solution Architecture** | Turning business problems into AI systems: model selection, data flow, cost and scalability planning |
+| **AI Agents & Automation** | Tool-calling agents and automated workflows built on GPT, Claude, Llama, Grok and DeepSeek |
+| **Conversational & Voice AI** | Chatbots, voice agents and Dialogflow assistants that boost engagement and automate support |
+| **RAG & Knowledge Systems** | Connecting LLMs to business data for accurate, context-aware answers |
+| **SaaS & Mobile Platforms** | Scalable full-stack SaaS products and cross-platform mobile apps |
+| **Cloud & Integrations** | AWS and GCP deployments; Stripe, Twilio, Mailchimp, OneSignal and Google Mail integrations |
 
-<br></br>
+## 🛠️ Tech Stack
 
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=plastic&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=plastic&logo=firebase) ![Code-Igniter](https://img.shields.io/badge/CodeIgniter-%23EF4223.svg?style=plastic&logo=codeIgniter&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=plastic&logo=graphql&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=plastic&logo=dart&logoColor=white) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=plastic&logo=Electron&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=plastic&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=plastic&logo=laravel&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=plastic&logo=jquery&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=plastic&logo=nuxt.js&logoColor=#00DC82) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=plastic&logo=redux&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=plastic&logo=vuedotjs&logoColor=%234FC08D) ![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=plastic&logo=vuetify&logoColor=AEDDFF) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=plastic&logo=web3.js&logoColor=white) ![Three js](https://img.shields.io/badge/threejs-black?style=plastic&logo=three.js&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=plastic&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=plastic&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=plastic&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=plastic&logo=sqlite&logoColor=white) ![Realm](https://img.shields.io/badge/Realm-39477F?style=plastic&logo=realm&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=plastic&logo=bitbucket&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=plastic&logo=gitlab&logoColor=white) ![Fastlane](https://img.shields.io/badge/fastlane-%2382bd4e.svg?style=plastic&logo=fastlane&logoColor=black) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=plastic&logo=gitlab&logoColor=white) ![FFmpeg](https://shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=plastic&labelColor=171717&logoColor=5cb85c) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=plastic&logo=Twilio&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=plastic&logo=Trello&logoColor=white) 
+**AI / ML**
 
-## 💻 My Github Stats:
-![hamzzay's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hamzzay&theme=vue-dark&show_icons=true&hide_border=true&layout=compact)
+<p>
+<img src="https://img.shields.io/badge/OpenAI%20GPT-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI GPT" />
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+<img src="https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Llama" />
+<img src="https://img.shields.io/badge/Grok-000000?style=for-the-badge&logo=x&logoColor=white" alt="Grok" />
+<img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logoColor=white" alt="DeepSeek" />
+<img src="https://img.shields.io/badge/Dialogflow-FF9800?style=for-the-badge&logo=dialogflow&logoColor=white" alt="Dialogflow" />
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+</p>
 
+**Frontend & Mobile**
 
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,redux,ts,js,threejs,electron,flutter" alt="Frontend and mobile skills" />
+</p>
+
+**Backend**
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,php,laravel,django,graphql" alt="Backend skills" />
+</p>
+
+**Databases, Cloud & DevOps**
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,firebase,aws,gcp,nginx,git,gitlab,bitbucket" alt="Database, cloud and DevOps skills" />
+</p>
+
+**Integrations**
+
+<p>
+<img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe" />
+<img src="https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white" alt="Twilio" />
+<img src="https://img.shields.io/badge/Mailchimp-FFE01B?style=for-the-badge&logo=mailchimp&logoColor=black" alt="Mailchimp" />
+<img src="https://img.shields.io/badge/OneSignal-E54B4D?style=for-the-badge&logo=onesignal&logoColor=white" alt="OneSignal" />
+<img src="https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white" alt="Web3.js" />
+</p>
+
+## 🤝 Let's Work Together
+
+<div align="center">
+<a href="https://hamzayaseen.com/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/hamzzay/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://calendly.com/hamzzay/experiment1et" target="_blank"><img src="https://img.shields.io/badge/Book%20a%20Consultation-006BFF?style=for-the-badge&logo=calendly&logoColor=white" alt="Book a consultation" /></a>
+<a href="https://github.com/hamzzay" target="_blank"><img src="https://img.shields.io/badge/GitHub-24292e?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=hamzzay&style=flat-square&color=blueviolet" alt="Profile views" />
+</div>
