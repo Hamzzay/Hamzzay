@@ -162,4 +162,4 @@ With a free 30 minute call where you show me how the work gets done today. Then 
 
 I take on projects myself, from a single workflow to the architecture of a whole platform. When the work needs more hands, I bring in the right engineers and stay your one point of contact.
 
-[Book a free 30 minute call](https://calendly.com/hamzzay/one-on-one-consultation) · [LinkedIn](https://www.linkedin.com/in/hamzzay/) · [hamzayaseen.com](https://hamzayaseen.com) · [Stackup Solutions](https://stackupsolutions.com) · [Reviews on Clutch](https://clutch.co/profile/stackup-solutions-0)
+[Book a free 30 minute call](https://calendly.com/hamzzay/one-on-one-consultation) · [LinkedIn](https://www.linkedin.com/in/hamzzay/) · [Stackup Solutions](https://stackupsolutions.com) · [Reviews on Clutch](https://clutch.co/profile/stackup-solutions-0)
