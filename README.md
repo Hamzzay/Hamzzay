@@ -81,7 +81,7 @@ Salon staff ask, and the owner's own guide answers.
 | Product | What it does |
 | :-- | :-- |
 | **10-4 Global Logistics** | Shippers price freight online, compare carriers and pay in one place. |
-| **[Sarge](https://sarge.com)** | Legal answers for police officers, matched to their jurisdiction. |
+| **Sarge** | Legal answers for police officers, matched to their jurisdiction. |
 | **Seller Genius AI** | Voice agents that make and answer real estate sales calls. |
 | **Chairboss** | Booking and business management for service providers, with AI built in. |
 | **Paddlewar** | Runs a nationwide pickleball league: teams, schedules and memberships. |
