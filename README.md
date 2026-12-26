@@ -1,83 +1,165 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hamzzay/hamzzay/main/assets/header-dark.svg">
+  <img alt="Hi, I'm Hamza. I design, build and lead AI systems and custom software that businesses run on." src="https://raw.githubusercontent.com/Hamzzay/hamzzay/main/assets/header-light.svg" width="100%">
+</picture>
 
-# Hi, I'm Hamza 👋
+I'm **Hamza Yaseen**, an AI solutions architect and full stack developer, and the founder of [Stackup Solutions](https://github.com/Stackup-Solutions). I've been building software since 2017, most of it for companies in the US: field service, freight, staffing, healthcare, real estate, legal and sports.
 
-### AI Solutions Architect · Full-Stack Developer
+I sit with the people who do the work, find the job that costs them the most time, and design the system that takes it off their hands. Then I build it, or lead the engineers who do, and stay until people are using it every day.
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&center=true&vCenter=true&width=650&lines=Designing+AI+solutions+that+ship+to+production;AI+Agents+%7C+RAG+%7C+Chatbots+%7C+Voice+AI;Architecture+%E2%86%92+Build+%E2%86%92+Scale;Top+Rated+Plus+on+Upwork+%E2%AD%90" alt="Typing SVG" /></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hamzzay/hamzzay/main/assets/numbers-dark.svg">
+  <img alt="Building software since 2017, 500+ projects delivered, 300+ clients, 4.9 rating on Clutch" src="https://raw.githubusercontent.com/Hamzzay/hamzzay/main/assets/numbers-light.svg" width="100%">
+</picture>
 
-</div>
+### Results clients reported
 
----
+| Result | Where |
+| :-- | :-- |
+| **30% more booked appointments** | An AI voice agent for a nationwide fencing company |
+| **20 hours a week back** | An after hours front desk for a family dental practice |
+| **Over 70% less scheduling work** | Tournament software, [reported on Clutch](https://clutch.co/profile/stackup-solutions-0) |
+| **About 90% of tenant questions answered without staff** | A WhatsApp assistant for an apartment operator |
 
-## 🧠 About Me
+### What I can take on
 
-I design and deliver **AI-powered products end-to-end**, from solution architecture and model selection to production-ready web and mobile apps. I'm a **Top Rated Plus** freelancer on Upwork and have completed **200+ projects**, including **50+ AI-powered applications**, **40+ SaaS platforms** and **60+ hybrid mobile apps**.
+| Area | What it means |
+| :-- | :-- |
+| **AI solution architecture** | Which model, what it may do alone, what it costs to run, and where a person has to step in. |
+| **AI agents and workflows** | Calls, emails and documents turned into quotes, jobs and invoices, with a person approving what matters. |
+| **Voice agents** | Phone agents that answer day and night, book visits and pass urgent calls to the team. |
+| **Search across documents** | Ask in plain words, get the answer and the page it came from. |
+| **Custom business software** | CRMs, dispatch, quoting, booking and recruiting, built around how the team already works. |
+| **Web and mobile apps** | From the first version to paying users, on the web, iPhone and Android. |
+| **Technical leadership** | Scope, architecture, planning and code review, with one person answering for the result. |
 
-If you're looking for someone who brings ideas, makes sure everything is done the right way and gets things done fast, let's connect and turn your ideas into reality.
+### Systems I've designed and led
 
-## 🏛️ What I Architect & Build
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/Hamzzay/hamzzay/main/assets/windows.webp" alt="Window estimates, shown with sample data" width="100%"><br>
+<b>Window estimates</b><br>
+From the first call to the paid invoice, for a window company in Texas.
+</td>
+<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/Hamzzay/hamzzay/main/assets/voice.webp" alt="AI voice agent, shown with sample data" width="100%"><br>
+<b>AI voice agent</b><br>
+Answers calls for a nationwide fencing company. 30% more booked appointments.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/Hamzzay/hamzzay/main/assets/lease.webp" alt="Lease reader, shown with sample data" width="100%"><br>
+<b>Lease reader</b><br>
+Reads commercial leases and marks what doesn't match the broker's sheet.
+</td>
+<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/Hamzzay/hamzzay/main/assets/recruit.webp" alt="Recruiting CRM, shown with sample data" width="100%"><br>
+<b>Recruiting CRM</b><br>
+A whole candidate database you can search in one sentence.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/Hamzzay/hamzzay/main/assets/shuttle.webp" alt="Shuttle bookings, shown with sample data" width="100%"><br>
+<b>Shuttle bookings</b><br>
+Website, office and driver, all on the same booking.
+</td>
+<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/Hamzzay/hamzzay/main/assets/salon.webp" alt="Staff assistant, shown with sample data" width="100%"><br>
+<b>Staff assistant</b><br>
+Salon staff ask, and the owner's own guide answers.
+</td>
+</tr>
+</table>
 
-| Area | Focus |
-| --- | --- |
-| **AI Solution Architecture** | Turning business problems into AI systems: model selection, data flow, cost and scalability planning |
-| **AI Agents & Automation** | Tool-calling agents and automated workflows built on GPT, Claude, Llama, Grok and DeepSeek |
-| **Conversational & Voice AI** | Chatbots, voice agents and Dialogflow assistants that boost engagement and automate support |
-| **RAG & Knowledge Systems** | Connecting LLMs to business data for accurate, context-aware answers |
-| **SaaS & Mobile Platforms** | Scalable full-stack SaaS products and cross-platform mobile apps |
-| **Cloud & Integrations** | AWS and GCP deployments; Stripe, Twilio, Mailchimp, OneSignal and Google Mail integrations |
+<sub>Built with my team for client businesses. The screens are redrawn with sample data.</sub>
 
-## 🛠️ Tech Stack
+### Products I've worked on
 
-**AI / ML**
+| Product | What it does |
+| :-- | :-- |
+| **10-4 Global Logistics** | Shippers price freight online, compare carriers and pay in one place. |
+| **[Sarge](https://sarge.com)** | Legal answers for police officers, matched to their jurisdiction. |
+| **Seller Genius AI** | Voice agents that make and answer real estate sales calls. |
+| **Chairboss** | Booking and business management for service providers, with AI built in. |
+| **Paddlewar** | Runs a nationwide pickleball league: teams, schedules and memberships. |
+| **Dental Mastery Dynamics** | Daily numbers for dental practices, with an assistant that answers questions about them. |
 
-<p>
-<img src="https://img.shields.io/badge/OpenAI%20GPT-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI GPT" />
-<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
-<img src="https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Llama" />
-<img src="https://img.shields.io/badge/Grok-000000?style=for-the-badge&logo=x&logoColor=white" alt="Grok" />
-<img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logoColor=white" alt="DeepSeek" />
-<img src="https://img.shields.io/badge/Dialogflow-FF9800?style=for-the-badge&logo=dialogflow&logoColor=white" alt="Dialogflow" />
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-</p>
+### What clients say
 
-**Frontend & Mobile**
+> "If you need a partner who lives and breathes AI, writes production grade code, and treats your project like their own startup, hire Hamza."
+>
+> **Dental Mastery Dynamics**
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,nuxtjs,redux,ts,js,threejs,electron,flutter" alt="Frontend and mobile skills" />
-</p>
+<!-- -->
 
-**Backend**
+> "Hamza took our lead intake, scheduling, payments, and CRM, systems that weren't talking to each other, and turned them into one system that actually runs itself."
+>
+> **Dan Dover**, Apex Windows
 
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,php,laravel,django,graphql" alt="Backend skills" />
-</p>
+### How I work
 
-**Databases, Cloud & DevOps**
+* **I start with the job that hurts.** One workflow goes live first. The next part follows once people use it.
+* **AI prepares, people decide.** Prices, hiring, medical and legal calls stay with a person.
+* **I say no to AI when plain software is enough.** It is cheaper to run and easier to trust.
+* **You always know where things stand.** A plan in writing, something to look at early, and bad news the day I have it.
+* **You own it.** Code, data and documentation.
 
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,sqlite,firebase,aws,gcp,nginx,git,gitlab,bitbucket" alt="Database, cloud and DevOps skills" />
-</p>
+### What I work with
 
-**Integrations**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hamzzay/hamzzay/main/assets/stack-dark.svg">
+  <img alt="OpenAI, Claude, Llama, LangChain, n8n, Next.js, React, Vue, Flutter, TypeScript, Node.js, NestJS, Python, Laravel, Go, PostgreSQL, MongoDB, Redis, AWS, Google Cloud" src="https://raw.githubusercontent.com/Hamzzay/hamzzay/main/assets/stack-light.svg" width="100%">
+</picture>
 
-<p>
-<img src="https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe" />
-<img src="https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white" alt="Twilio" />
-<img src="https://img.shields.io/badge/Mailchimp-FFE01B?style=for-the-badge&logo=mailchimp&logoColor=black" alt="Mailchimp" />
-<img src="https://img.shields.io/badge/OneSignal-E54B4D?style=for-the-badge&logo=onesignal&logoColor=white" alt="OneSignal" />
-<img src="https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white" alt="Web3.js" />
-</p>
+### Questions people ask me
 
-## 🤝 Let's Work Together
+<details>
+<summary><b>What does Hamza Yaseen do?</b></summary>
 
-<div align="center">
-<a href="https://hamzayaseen.com/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/hamzzay/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://calendly.com/hamzzay/experiment1et" target="_blank"><img src="https://img.shields.io/badge/Book%20a%20Consultation-006BFF?style=for-the-badge&logo=calendly&logoColor=white" alt="Book a consultation" /></a>
-<a href="https://github.com/hamzzay" target="_blank"><img src="https://img.shields.io/badge/GitHub-24292e?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+Hamza Yaseen is an AI solutions architect and full stack developer. He designs and builds AI workflows, voice agents, document search and custom business software, and he founded Stackup Solutions in 2020.
 
-<br/><br/>
+</details>
 
-<img src="https://komarev.com/ghpvc/?username=hamzzay&style=flat-square&color=blueviolet" alt="Profile views" />
-</div>
+<details>
+<summary><b>Do you work with companies in the US?</b></summary>
+
+Yes, most of my clients are in the US. I work US hours from Pakistan.
+
+</details>
+
+<details>
+<summary><b>Can you add AI to the software we already use?</b></summary>
+
+Usually. AI can connect to most CRM, TMS, ATS, accounting and practice systems. What is possible depends on what each one allows, so I check that before you commit to anything.
+
+</details>
+
+<details>
+<summary><b>Should we buy software or build our own?</b></summary>
+
+Buy when a product fits the way you work. Build when you pay for several tools that don't talk to each other, or the bill grows with every person you hire.
+
+</details>
+
+<details>
+<summary><b>Who owns the code?</b></summary>
+
+You do. The code, the data and the documentation.
+
+</details>
+
+<details>
+<summary><b>How does a project start?</b></summary>
+
+With a free 30 minute call where you show me how the work gets done today. Then you get a written scope, and we start with one workflow.
+
+</details>
+
+### Working with me
+
+I take on projects myself, from a single workflow to the architecture of a whole platform. When the work needs more hands, I bring in the right engineers and stay your one point of contact.
+
+[Book a free 30 minute call](https://calendly.com/hamzzay/one-on-one-consultation) · [LinkedIn](https://www.linkedin.com/in/hamzzay/) · [hamzayaseen.com](https://hamzayaseen.com) · [Stackup Solutions](https://stackupsolutions.com) · [Reviews on Clutch](https://clutch.co/profile/stackup-solutions-0)
